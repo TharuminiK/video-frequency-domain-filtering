@@ -1,0 +1,11 @@
+1.Load video
+2.Extract frames
+3.Select frames
+4.Convert to grayscale
+5.Apply FFT
+6.Shift spectrum
+7.Compute magnitude spectrum
+8.Create ILPF / GLPF
+9.Apply filters
+10.Reconstruct image
+11.Compare results
