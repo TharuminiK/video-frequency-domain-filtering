@@ -28,7 +28,8 @@ This project investigates frequency-domain noise characteristics and low-pass fi
 ├── video_frequency_filtering.m
 ├── Original_video.mp4
 └── Frequency_Domain_Noise_Analysis_Report.pdf
-```[cite: 1, 23]
+```
+[cite: 1, 23]
 
 ## How to Run
 
